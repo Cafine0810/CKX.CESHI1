@@ -1,0 +1,16 @@
+{
+  "name": "爱你的心",
+  "short_name": "爱心动画",
+  "description": "炫酷的爱心动画，送给远方的你",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#ff4757",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
